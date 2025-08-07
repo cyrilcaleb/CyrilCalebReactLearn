@@ -1,0 +1,16 @@
+.welcMssg{
+    background-color: rgb(105, 236, 105);
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: larger;
+}
+.loginPrompt{
+    background-color: rgb(236, 105, 105);
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: larger;
+}

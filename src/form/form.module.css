@@ -1,0 +1,54 @@
+
+.formProfilePicture{
+    color: whitesmoke;
+    background-color: blue;
+}
+.formDiv p {
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+.formDiv button {
+    text-align: center;
+    text-transform: uppercase;
+    margin: auto;
+}
+.validateEmailText{
+    font-size: 10px;
+    text-transform: lowercase;
+}
+.submitDiv{
+    text-align: center;
+}
+.formDiv{
+    padding-left: 20px;
+    padding-bottom: 40px;
+    padding-top: 40px;
+    padding-right: 20px;
+    display: inline-block;
+    text-align: left;
+    background-color: antiquewhite;
+    color: rgb(31, 30, 30);
+    margin: 10px;
+}
+
+.formName{
+    text-transform: capitalize;
+}
+.formEmail{
+    text-transform: lowercase;
+    text-align: right;
+}
+.passwordChecker{
+    width: auto;
+    border: 1px solid aliceblue;
+    border-radius: 10px;
+    background-color: beige;
+}
+.passwordChecker p{
+    font-size: 10px;
+    text-transform: capitalize;
+}
+.required{
+    color: red;
+}

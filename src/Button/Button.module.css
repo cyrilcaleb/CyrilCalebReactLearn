@@ -1,0 +1,16 @@
+.button{
+  background-color: rgb(98, 98, 231);
+  background-repeat: no-repeat;
+  padding: 10px;
+  color: antiquewhite;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+}
+.button:hover{
+  background-color: antiquewhite;
+  color: rgb(98, 98, 231);
+  border: 2px solid rgb(98, 98, 231);
+  padding: 8px;
+}

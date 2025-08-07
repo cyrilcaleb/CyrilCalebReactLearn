@@ -1,0 +1,74 @@
+*{
+    transition: all 0.5s;
+}
+.funcDiv{
+    background-color: rgba(0, 0, 0, 0.5);
+    text-align: center;
+    display: inline-block;
+    max-width: fit-content;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.4);
+}
+.funcDiv:hover{
+    background-color: rgba(0, 0, 0, 0.1);
+}
+.pValue{
+    font-size: 90px;
+    font-weight: 100;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 10px;
+    color: black;
+}
+
+.button{
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 20px;
+    margin: 5px;
+    background-color: rgba(32, 32, 32, 0.678);
+    color: aqua;
+    cursor: pointer;
+}
+.button:hover{
+    color: rgba(32, 32, 32, 0.678);
+    background-color: aqua;
+    border: 2px solid rgba(32, 32, 32, 0.678);
+    padding: 10px;
+}
+.button:active{
+    color: rgb(247, 248, 250);
+    background-color: rgb(40, 187, 187);
+    color: rgb(32, 32, 32);
+}
+
+p{
+    font-size: 20px;
+    font-weight: 200;
+    font-family: sans-serif;
+    margin: 1px;
+    color: black;
+}
+
+button{
+    border-radius: 5px;
+    padding: 5px;
+    font-size: 15px;
+    margin: 5px;
+    background-color: rgba(32, 32, 32, 0.678);
+    color: aqua;
+    cursor: pointer;
+}
+button:hover{
+    color: rgba(32, 32, 32, 0.678);
+    background-color: aqua;
+    border: 2px solid rgba(32, 32, 32, 0.678);
+    padding: 5px;
+}
+button:active{
+    color: rgb(247, 248, 250);
+    background-color: rgb(40, 187, 187);
+    color: rgb(32, 32, 32);
+}
+
